@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Duelo decisivo entre Moucho Maximo y Racing de Negreira</title>
+  <desc id="desc">Los escudos de Moucho Maximo y Racing de Negreira se enfrentan en un campo iluminado.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#10212b"/><stop offset="1" stop-color="#071116"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#d6ff00" stop-opacity=".35"/><stop offset="1" stop-color="#d6ff00" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity=".65"/></filter>
+  </defs>
+  <rect width="1200" height="680" fill="url(#bg)"/>
+  <ellipse cx="600" cy="260" rx="560" ry="400" fill="url(#glow)"/>
+  <path d="M0 500 Q600 390 1200 500V680H0Z" fill="#132d24"/>
+  <path d="M0 565 Q600 455 1200 565M600 490v190M515 680q0-80 85-80t85 80" fill="none" stroke="#d7f0dc" stroke-opacity=".22" stroke-width="4"/>
+  <path d="M300 230 900 440M900 230 300 440" stroke="#d6ff00" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+  <g filter="url(#shadow)">
+    <circle cx="300" cy="300" r="150" fill="#09131a" stroke="#d6ff00" stroke-width="9"/>
+    <image href="../teams/moucho-maximo.webp" x="190" y="190" width="220" height="220" preserveAspectRatio="xMidYMid meet"/>
+    <circle cx="900" cy="300" r="150" fill="#09131a" stroke="#d6ff00" stroke-width="9"/>
+    <image href="../teams/racing-negreira.webp" x="790" y="190" width="220" height="220" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+  <rect x="455" y="275" width="290" height="74" rx="37" fill="#d6ff00"/>
+  <text x="600" y="326" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="900" fill="#071116">TODO O NADA</text>
+  <text x="300" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="800" fill="#fff">MOUCHO MAXIMO</text>
+  <text x="900" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="800" fill="#fff">RACING DE NEGREIRA</text>
+</svg>

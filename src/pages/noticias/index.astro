@@ -4,7 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import NewsCard from '../../components/NewsCard.astro';
 const news = (await getCollection('noticias')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-const categories = ['Todas', 'Actualidad', 'Lesionados', 'Fichajes', 'Polémicas', 'Humor'];
+const categories = ['Todas', 'Lesionados', 'Fichajes', 'Polémicas', 'Humor'];
 ---
 <BaseLayout title="Noticias · Mouchos League" description="Todas las noticias, rumores, polémicas y humor de Mouchos League.">
   <PageHero eyebrow="Redacción Mouchense" title="Noticias" intro="Actualidad, mercado y la dosis necesaria de polémica de nuestra liga fantasy. Las piezas iniciales son demostraciones ficticias." stat="ML" />
